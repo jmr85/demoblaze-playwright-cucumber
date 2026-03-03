@@ -1,0 +1,22 @@
+{
+  "name": "demoblaze-playwright-cucumber",
+  "version": "1.0.0",
+  "description": "Demoblaze E2E & API testing with Playwright + Cucumber BDD",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js --profile smoke",
+    "test:regression": "cucumber-js --profile regression",
+    "test:api": "cucumber-js --profile api",
+    "test:headed": "cross-env HEADLESS=false cucumber-js",
+    "test:debug": "cross-env HEADLESS=false SLOWMO=500 cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "@playwright/test": "^1.44.0",
+    "cross-env": "^7.0.3",
+    "playwright": "^1.44.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.4.5"
+  }
+}
